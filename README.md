@@ -5,8 +5,8 @@ Software engineer focused on Python and Django backends. I teach programming at 
 #### Live Sites
 
 - [TARS Academy (tarscode.ir)](https://tarscode.ir/): Programming education platform for Python, Django, Linux, and PostgreSQL courses.
-- [Cinflix (cinflix.ir)](https://cinflix.ir/): Movies and TV series streaming platform with smart subtitles and watch parties.
-- [PromptReady (promptready.ir)](https://promptready.ir/): Curated Persian AI prompt library for image generation, writing, and coding.
+- [Cinflix (cinflix.ir)](https://cinflix.ir/): Cross-platform movies and TV series streaming platform (Web, Android, Windows, macOS) with smart subtitles and watch parties.
+- [AnyPrompt (anyprompt.ir)](https://anyprompt.ir/): Curated Persian AI prompt marketplace for image generation, writing, and coding.
 
 #### Flagship Projects
 
